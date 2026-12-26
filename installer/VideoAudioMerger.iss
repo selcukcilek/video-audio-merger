@@ -5,7 +5,7 @@
 #define MyAppName "Video & Audio Merger"
 #define MyAppVersion "2.0.0"
 #define MyAppPublisher "Open Source (MIT)"
-#define MyAppURL "https://github.com/YOUR_USERNAME/video-audio-merger"
+#define MyAppURL "https://github.com/selcukcilek/video-audio-merger"
 #define MyAppExeName "VideoAudioMerger.exe"
 
 [Setup]

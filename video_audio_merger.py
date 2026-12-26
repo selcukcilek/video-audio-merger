@@ -26,7 +26,7 @@ APP_CONFIG_DIR = os.path.join(
     os.environ.get("APPDATA") or os.path.expanduser("~"), "VideoAudioMerger"
 )
 APP_CONFIG_PATH = os.path.join(APP_CONFIG_DIR, "config.json")
-GITHUB_URL = "https://github.com/YOUR_USERNAME/video-audio-merger"
+GITHUB_URL = "https://github.com/selcukcilek/video-audio-merger"
 
 # Color palette (Modern Slate Dark)
 COLORS = {

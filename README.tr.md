@@ -6,7 +6,7 @@
 
 [English (README.md)](README.md) • **Türkçe**
 
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?style=flat-square&logo=windows)](https://github.com/YOUR_USERNAME/video-audio-merger/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?style=flat-square&logo=windows)](https://github.com/selcukcilek/video-audio-merger/releases)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FFmpeg](https://img.shields.io/badge/altyap%C4%B1-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
 [![Diller](https://img.shields.io/badge/aray%C3%BCz-T%C3%BCrk%C3%A7e%20%7C%20English-3B82F6?style=flat-square)](#ozellikler)
@@ -73,7 +73,7 @@ FFmpeg kullanarak bir video dosyası ile ayrı bir ses dosyasını görüntüyü
 **Python 3.10+** ve **FFmpeg** gerektirir (`PATH` içinde veya proje klasöründe `ffmpeg.exe`).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/video-audio-merger.git
+git clone https://github.com/selcukcilek/video-audio-merger.git
 cd video-audio-merger
 python video_audio_merger.py
 ```

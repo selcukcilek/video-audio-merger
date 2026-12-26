@@ -6,7 +6,7 @@
 
 **English** • [Türkçe (README.tr.md)](README.tr.md)
 
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?style=flat-square&logo=windows)](https://github.com/YOUR_USERNAME/video-audio-merger/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?style=flat-square&logo=windows)](https://github.com/selcukcilek/video-audio-merger/releases)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FFmpeg](https://img.shields.io/badge/powered%20by-FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
 [![Languages](https://img.shields.io/badge/UI-English%20%7C%20T%C3%BCrk%C3%A7e-3B82F6?style=flat-square)](#features)
@@ -77,7 +77,7 @@ Use the **`EN | TR`** pill in the top-right corner at any time to switch languag
 Requires **Python 3.10+** and **FFmpeg** (either in `PATH` or placed as `ffmpeg.exe` in the project folder).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/video-audio-merger.git
+git clone https://github.com/selcukcilek/video-audio-merger.git
 cd video-audio-merger
 python video_audio_merger.py
 ```
