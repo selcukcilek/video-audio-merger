@@ -1,0 +1,4 @@
+# Runtime requires zero external pip packages (uses Python stdlib tkinter + FFmpeg).
+# Optional build dependencies (for creating Windows EXE & regenerating icon assets):
+pyinstaller>=6.0
+pillow>=10.0
